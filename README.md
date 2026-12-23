@@ -2,7 +2,7 @@
 
 
 
-!\[./thefig.png](TIE Fighter)
+![TIE Fighter](./thefig.png)
 
 
 
