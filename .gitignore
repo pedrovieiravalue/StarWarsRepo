@@ -1,0 +1,5 @@
+.project
+.env
+node_modules/
+
+**/*.css
